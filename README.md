@@ -121,7 +121,7 @@ A license will be added as the project moves towards public development and dist
 
 ### 🌱 FarmLink 360
 
-**Designed by Sir Silvester and Daniel Juma**
+**Designed by Sir Silvester, Daniel Juma,Faith Muthoni and Joy Kilonzo**
 
 *Empowering Agriculture Through Technology.*
 :::
